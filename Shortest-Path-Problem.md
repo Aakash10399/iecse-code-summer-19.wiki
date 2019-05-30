@@ -1,6 +1,6 @@
 Dijkstra's algorithm is an algorithm to find the shortest paths between two nodes in a graph. For a given source node, this algorithm finds the minimum distance between the source node and every other node in the graph. 
 
-Let the source node be named the $root$. Let the distance of the node **Y** be the distance from the **root** to the node **Y**. The algorithm advances as follows,
+Let the source node be named the **root**. Let the distance of the node **Y** be the distance from the **root** to the node **Y**. The algorithm advances as follows,
 
 1. Mark all the nodes as unvisited. Create a set of vertices with all the vertices as unvisited set. 
 
