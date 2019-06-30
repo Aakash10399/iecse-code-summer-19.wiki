@@ -12,3 +12,5 @@
 * [Graph Traversals](https://github.com/Aakash10399/iecse-code-summer-19/wiki/Graph-Traversals)
 * [Shortest Path Problem](https://github.com/Aakash10399/iecse-code-summer-19/wiki/Shortest-Path-Problem)
 * [More on Graphs](https://github.com/Aakash10399/iecse-code-summer-19/wiki/More-on-Graphs)
+# Task 4
+* [Disjoint Set Union](https://github.com/Aakash10399/iecse-code-summer-19/wiki/Disjoint-Set-Union)
