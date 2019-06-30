@@ -1,4 +1,4 @@
-Here are some links that you can go thorough for understanding the concepts.
+Here are some links that you can go through for understanding the concepts.
 - [GeeksForGeeks](https://www.geeksforgeeks.org/union-find/)
 - [HackerEarth](https://www.hackerearth.com/practice/notes/disjoint-set-union-union-find/)
 - [TopCoder](https://www.topcoder.com/community/data-science/data-science-tutorials/disjoint-set-data-structures/)
